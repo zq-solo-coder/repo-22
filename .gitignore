@@ -4,3 +4,6 @@ build/
 routes/
 log/
 upload/
+# Build artifacts
+.pnpm-store
+dist
